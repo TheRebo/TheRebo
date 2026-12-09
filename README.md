@@ -8,13 +8,14 @@ just your typical high schooler boy turned college student who happens to enjoy 
 
 ```
 ┌─ info
-│  age       :  16
+│  age       :  17
 │  location  :  (small town) > big city in Indonesia 🇮🇩 
 │  status    :  (high school) > college student
 │
 ├─ interests
 │  • sleeping
 │  • gaming
+│  • chilling
 │  • listening to music
 │  • tech stuff
 │  • milk (better than coffee, not changing my mind)
